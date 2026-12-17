@@ -1,0 +1,42 @@
+name: Update "Last updated" date
+
+# After every push to master, set the footer "Last updated" date on all pages
+# to the date of the latest commit (Pacific time) and commit it back.
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-last-updated
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Pushes made with GITHUB_TOKEN don't re-trigger workflows; this is an extra guard.
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - name: Update date
+        run: |
+          DATE=$(TZ=America/Los_Angeles date -d "@$(git log -1 --format=%ct)" '+%b %-d, %Y')
+          python3 .github/scripts/update_last_updated.py "$DATE"
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet; then
+            echo "Date already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "chore: update Last updated date"
+          git pull --rebase origin master
+          git push origin HEAD:master
