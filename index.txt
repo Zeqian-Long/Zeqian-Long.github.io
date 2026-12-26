@@ -56,11 +56,11 @@ d:I[9665,[],"OutletBoundary"]
       root.lang = 'en';
       root.setAttribute('data-locale', 'en');
     }
-  a:T4e2,👋 **Welcome to my homepage!**
+  a:T4fb,👋 **Welcome to my homepage!**
 
 I'm a first-year CS Master's student at **Stanford University**. I earned my undergraduate degree in Mathematics and Computer Science from the **University of Illinois Urbana-Champaign** as a [Bronze Tablet Scholar](https://digital.library.illinois.edu/collections/81101fb0-e3fb-012f-c5b6-0019b9e633c5-5), the university’s highest honor for graduating students.
 
-My research lies at the intersection of physical AI, simulation, and self-improving agents. I'm fortunate to work in the [CogAI group](https://jiajunwu.com/) at [Stanford Vision and Learning Lab](https://svl.stanford.edu/), under the guidance of [Chen Geng](https://chen-geng.com/).
+My research lies at the intersection of physical AI, simulation, and self-improving agents. Since summer 2026, I've been fortunate to work in the [CogAI group](https://jiajunwu.com/) at [Stanford Vision and Learning Lab](https://svl.stanford.edu/), under the guidance of [Chen Geng](https://chen-geng.com/).
 
 Besides, I have worked on several related directions, including creative & controllable visual generation (advised by **[Yue Ma](https://mayuelala.github.io/)**), adversarial attack and immunization (advised by **[Prof. James M. Rehg](https://rehg.org/)**), KG-guided LLM reasoning (ULab@UIUC, advised by **[Prof. Jiaxuan You](https://cs.stanford.edu/people/jiaxuan/)**), and multimodal learning at the Vision and Multimodal Research Center of **[BAAI (Beijing Academy of Artificial Intelligence)](https://www.baai.ac.cn/en/)**.
 
