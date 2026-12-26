@@ -56,11 +56,11 @@ d:I[9665,[],"OutletBoundary"]
       root.lang = 'en';
       root.setAttribute('data-locale', 'en');
     }
-  a:T7fd,👋 **Welcome to my homepage!**
+  a:T801,👋 **Welcome to my homepage!**
 
 I'm a first-year CS Master's student at **Stanford University**. I earned my undergraduate degree in Mathematics and Computer Science from the **University of Illinois Urbana-Champaign** as a [Bronze Tablet Scholar](https://digital.library.illinois.edu/collections/81101fb0-e3fb-012f-c5b6-0019b9e633c5-5), the university’s highest honor for graduating students.
 
-My research lies at the intersection of physical AI, simulation, and self-improving agents. Amid the explosion of agentic AI, vision, and robotics, I'm currently obsessed with recursive self-improvement (RSI): how systems evolve, how to evaluate them, and where the magic of recursion comes from.
+My research lies at the intersection of physical AI, simulation, and self-improving agents. Amid the explosion of agentic AI, vision, and robotics, I'm currently obsessed with **recursive self-improvement (RSI)**: how systems evolve, how to evaluate them, and where the magic of recursion comes from.
 
 Previously, I worked as a student researcher in the [CogAI group](https://jiajunwu.com/) at Stanford and the [Rehg Lab](https://rehg.org/) and [ULab](https://cs.stanford.edu/people/jiaxuan/) at UIUC, and as a research intern at [BAAI](https://www.baai.ac.cn/en/). I also collaborated with [Yue Ma](https://mayuelala.github.io/) at HKUST. More details can be found in my [CV](/CV_Zeqian_Long.pdf).
 
